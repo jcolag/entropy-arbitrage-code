@@ -1,12 +1,12 @@
+---
+layout: none
+---
 <!--
 SPDX-FileCopyrightText: 2020 John Colagioia <john@colagioia.net>
 
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
----
-layout: none
----
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator>
