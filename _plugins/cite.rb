@@ -8,11 +8,11 @@
 class CiteInlineTag < Liquid::Tag
   def initialize(tag_name, text, parse_context)
     super
-    @text = text
+    @text = text.strip
   end
 
   def render(_context)
-    "<figcaption class=\"quote-author\"><cite>#{@text}" \
+    "<figcaption class=\"quote-author\" markdown=\"0\"><cite>#{@text}" \
       '</cite></figcaption>'
   end
 end
