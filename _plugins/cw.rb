@@ -15,7 +15,7 @@ class ContentWarningTag < Liquid::Tag
   def render(context)
     site = context.registers[:site]
     converter = site.find_converter_instance(::Jekyll::Converters::Markdown)
-    html = converter.convert(@text)
+    html = converter.convert(@text).gsub('<p>', '').gsub('</p>', '')
     "<div class='#{@klass}'><i class='#{@icon}'></i>" \
       " <b>#{@msg}</b>:  #{html}</div>"
   end
