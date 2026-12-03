@@ -6,7 +6,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 <details>
   <summary>
-    What do we mean by <i>less well</i>?
+  What do we mean by <i>less well</i>?
   </summary>
   Free Culture exists as a special kind of idea.  By licensing a work
   appropriately, the creator gives each of us permission, authority, and
