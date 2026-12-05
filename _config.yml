@@ -13,6 +13,7 @@ email: jcolag@colagioia.net
 description: John has thoughts. Some of those thoughts make it here. Some of those thoughts might even be worth reading.
 baseurl: "/blog"
 url: "https://john.colagioia.net"
+issn: 3145-0512
 
 diaspora:
   username: jcolag
