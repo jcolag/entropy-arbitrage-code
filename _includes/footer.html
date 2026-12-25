@@ -34,6 +34,9 @@ SPDX-License-Identifier: AGPL-3.0-or-later
               {{ site.title | escape }}
             {%- endif -%}
             </li>
+            {%- if site.issn -%}
+            <li>ISSN: <a href="https://portal.issn.org/resource/ISSN/{{ site.issn }}">{{ site.issn }}</a></li>
+            {%- endif -%}
             {%- if site.email -%}
             <li><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
             {%- endif -%}
