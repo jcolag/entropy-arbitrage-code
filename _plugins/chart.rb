@@ -21,7 +21,7 @@ class ChartInlineTag < Liquid::Tag
     cid.gsub!('-', '')
 
     return <<HERE
-<div width="#{@chart_x}" height="#{@chart_y}">
+<div markdown="0" width="#{@chart_x}" height="#{@chart_y}">
   <canvas id="#{@chart_name}" border="2px" width="#{@chart_x}" height="#{@chart_y}">
     #{@alt_text}
   </canvas>

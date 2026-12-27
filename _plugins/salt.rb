@@ -35,7 +35,7 @@ class SaltBlockTag < Liquid::Block
 
   def render(context)
     img = salt_to_svg super
-    "<div class='mock-ui' title='#{@opts[:title]}'>\n#{img}\n</div>"
+    "<div class='mock-ui' markdown=\"0\" title='#{@opts[:title]}'>\n#{img}\n</div>"
   end
 end
 Liquid::Template.register_tag('salt', SaltBlockTag)
