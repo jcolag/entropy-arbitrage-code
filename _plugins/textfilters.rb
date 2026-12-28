@@ -27,7 +27,9 @@ module Jekyll
     # Code for Liquid to find the first of a given weekday in a month/year.
     # 0-6 for the day of the week
     def first_w_of_month(date, dow)
-      day1 = Date.new date.year, date.month + 1, 1
+      month = date.month + 1
+      month = 1 if month > 12
+      day1 = Date.new date.year, month, 1
       wday = day1.wday
 
       wday == (dow + 1) % 7 ? day1 - 1 : day1 + (dow + 7 - wday) % 7
