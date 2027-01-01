@@ -9,7 +9,7 @@ SPDX-FileCopyrightText: 2020 John Colagioia <john@colagioia.net>
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
-<div id="search-modal">
+<div id="search-modal" markdown="0">
   <div>
     <img class="fa-spin spinner" src="/blog/assets/jc.svg">
     <br>
@@ -24,7 +24,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   </div>
 </div>
 <h1 id="headline">Search</h1>
-<div id="search-container">
+<div id="search-container" markdown="0">
   <input
     autofocus
     id="search-input"
